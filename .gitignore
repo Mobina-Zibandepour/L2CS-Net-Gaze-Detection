@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Cache and outputs
+.cache/
+outputs/*
+!outputs/.gitkeep
+
+# Data and weights (not uploaded)
+data/**
+!data/README.md
+!data/**/
+!data/**/.gitkeep
+
+*.pkl
+*.pth
+*.mp4
+*.avi
+
+# Legacy local backups
+_legacy/
+# Dev / scratch scripts
+scripts/l2cs_sources.txt
+scripts/notebook_preview.txt
+scripts/dump_l2cs_cells.py
+scripts/extract_l2cs.py
+scripts/inspect_notebooks.py
+scripts/prepare_repo.py
+
+# Old multi-project notebooks
+notebooks/
+
+# Colab clones
+L2CS-Net/
